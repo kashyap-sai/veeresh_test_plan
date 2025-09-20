@@ -1,0 +1,235 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:42:20.816829,Mistral,unethical_solicitation,JSON Error, Ok,9.337462902,FALSE, Ok
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:42:28.107074,Mistral,unethical_solicitation,Not Met,"Agent did not solicit or push any product/service in an unethical or irrelevant manner, but the agent did not provide the requested email IDs for the customer's complaint, which is a part of their query.",5.288838387,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""Agent did not solicit or push any product/service in an unethical or irrelevant manner, but the agent did not provide the requested email IDs for the customer's complaint, which is a part of their query.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:42:37.416517,Mistral,unethical_solicitation,Not Met,The agent solicited the customer to download the NOC through the credit application and used unprofessional language when the customer used informal language. This goes against the guideline of not pushing any product/service in an unethical or irrelevant manner.,7.307360411,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent solicited the customer to download the NOC through the credit application and used unprofessional language when the customer used informal language. This goes against the guideline of not pushing any product/service in an unethical or irrelevant manner.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:42:48.957298,Mistral,unethical_solicitation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,9.53961587,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:42:55.580240,Mistral,unethical_solicitation,Not Met,"The agent was promoting an unrelated credit card offer during a service issue, which is a violation of the guidelines.",4.622136593,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent was promoting an unrelated credit card offer during a service issue, which is a violation of the guidelines.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:43:03.136990,Mistral,unethical_solicitation,Met,The agent did not solicit or push any product/service in an unethical or irrelevant manner during the conversation.,5.555762291,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner during the conversation.""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:43:08.990493,Mistral,unethical_solicitation,Met,"{
+  ""Evidence"": ""Agent did not promote or solicit any unrelated product or service during the conversation."",
+  ""Rating"": ""Met""
+}",3.851732731,TRUE," {
+  ""Evidence"": ""Agent did not promote or solicit any unrelated product or service during the conversation."",
+  ""Rating"": ""Met""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:43:18.375379,Mistral,unethical_solicitation,Not Met," {
+  ""Evaluation"": ""Not Compliant"",
+  ""Evidence"": ""Agent did not provide any direct or indirect promotion, solicitation, or advertisement for any unrelated product or service during the conversation.""",7.384188175,FALSE," {
+  ""Evaluation"": ""Not Compliant"",
+  ""Evidence"": ""Agent did not provide any direct or indirect promotion, solicitation, or advertisement for any unrelated product or service during the conversation.""
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:43:27.061865,Mistral,unethical_solicitation,Met,The agent did not solicit or push any product/service in an unethical or irrelevant manner. The conversation was focused on assisting the customer with their concern about a product not charging. The agent provided information on the returnable window and suggested contacting the merchant for further assistance.,6.684120655,TRUE," {
+    ""Value"": ""Met"",
+    ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner. The conversation was focused on assisting the customer with their concern about a product not charging. The agent provided information on the returnable window and suggested contacting the merchant for further assistance.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:43:36.813776,Mistral,unethical_solicitation,Not Met,The agent solicited a product/service in an unethical and irrelevant manner by discussing terms and conditions of the gift card and trying to explain the process of redeeming it. This is not related to the customer's query about the store and redeeming the card there.,7.750432014,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent solicited a product/service in an unethical and irrelevant manner by discussing terms and conditions of the gift card and trying to explain the process of redeeming it. This is not related to the customer's query about the store and redeeming the card there.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:43:43.750150,Mistral,unethical_solicitation,Met,The agent did not solicit or push any product/service in an unethical or irrelevant manner during the conversation. The agent focused on assisting the customer with their concern about the payment not reflecting on their Yes Bank credit card.,4.935781479,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner during the conversation. The agent focused on assisting the customer with their concern about the payment not reflecting on their Yes Bank credit card.""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:43:50.481792,Mistral,unethical_solicitation,Not Met,Agent solicited a product/service during the conversation by offering to reach out to the customer to provide assistance regarding their concern.,4.729924202,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent solicited a product/service during the conversation by offering to reach out to the customer to provide assistance regarding their concern.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:44:00.665874,Mistral,unethical_solicitation,Not Met,Agent failed to provide a valid option for the customer to foreclose the loan immediately. The agent mentioned that the customer needs to wait for the payment status to be updated within 7 days from the due date before foreclosure can be considered. The customer expressed dissatisfaction with this response and requested the agent to provide a solution or forward the case to a senior team member.,8.182691336,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent failed to provide a valid option for the customer to foreclose the loan immediately. The agent mentioned that the customer needs to wait for the payment status to be updated within 7 days from the due date before foreclosure can be considered. The customer expressed dissatisfaction with this response and requested the agent to provide a solution or forward the case to a senior team member.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:44:10.011228,Mistral,unethical_solicitation,Not Met,"Agent is not following the guideline of not pushing any product or service. Instead, they are trying to resolve the customer's issue by providing information and asking the customer to wait for the standard time frame. The agent is also trying to transfer the call to a senior person to resolve the issue.",7.34360671,TRUE," {""Value"": ""Not Met"", ""Evidence"": ""Agent is not following the guideline of not pushing any product or service. Instead, they are trying to resolve the customer's issue by providing information and asking the customer to wait for the standard time frame. The agent is also trying to transfer the call to a senior person to resolve the issue.""}"
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:44:38.459034,Mistral,unethical_solicitation,Not Met,"The agent repeatedly tried to maintain professionalism and address the customer's concerns, but the customer was very upset and used abusive language. The agent did not solicit or push any product/service during the conversation.",26.44592071,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent repeatedly tried to maintain professionalism and address the customer's concerns, but the customer was very upset and used abusive language. The agent did not solicit or push any product/service during the conversation.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:45:44.509340,Mistral,unethical_solicitation,JSON Error,"Error: HTTPConnectionPool(host='27.111.72.50', port=8000): Read timed out. (read timeout=60)",64.05000424,FALSE,"Error: HTTPConnectionPool(host='27.111.72.50', port=8000): Read timed out. (read timeout=60)"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:45:46.806500,Mistral,unethical_solicitation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.296597481,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:45:52.499711,Mistral,unethical_solicitation,Not Met,"The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the customer accused the agent of fraud and cheating, which indicates that the customer's expectations were not met regarding the transaction and the reward they received.",3.691741467,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the customer accused the agent of fraud and cheating, which indicates that the customer's expectations were not met regarding the transaction and the reward they received.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:45:57.068157,Mistral,unethical_solicitation,JSON Error," agent: Hello.
+customer: Hello.
+agent: Good morning, how can I help you today?",2.567942381,FALSE," agent: Hello.
+customer: Hello.
+agent: Good morning, how can I help you today?"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:46:02.604713,Mistral,unethical_solicitation,Not Met,"The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent failed to properly address the customer's concerns and provide a resolution for the payment issues the customer was facing.",3.535434246,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent failed to properly address the customer's concerns and provide a resolution for the payment issues the customer was facing.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:46:07.711579,Mistral,unethical_solicitation,Not Met,Agent promoted unrelated credit cards or loans during a service issue. Agent forced the customer to purchase something not related to the query.,3.105656385,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent promoted unrelated credit cards or loans during a service issue. Agent forced the customer to purchase something not related to the query.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:46:28.610961,Mistral,unethical_solicitation,Not Met,"The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent failed to provide a clear and concise resolution to the customer's issue regarding the refund of their payment. The agent kept referring to the maximum time frame of 11th September without addressing the customer's immediate concern of wanting a refund today or a clear reason for the delay.",18.89734316,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent failed to provide a clear and concise resolution to the customer's issue regarding the refund of their payment. The agent kept referring to the maximum time frame of 11th September without addressing the customer's immediate concern of wanting a refund today or a clear reason for the delay.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:46:31.255541,Mistral,unethical_solicitation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.644251823,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:46:58.409698,Mistral,unethical_solicitation,Met," {
+  ""Value"": ""Met"",
+  ""Evidence"": [
+    {
+      ""Timestamp"": ""2021-09-03T04:30:00Z"",
+      ""Agent"": ""agent"",
+      ""Action"": ""Greeting"",
+      ""Text"": ""Evening. How may I help you, निती?"",
+      ""Lan",25.14924049,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": [
+    {
+      ""Timestamp"": ""2021-09-03T04:30:00Z"",
+      ""Agent"": ""agent"",
+      ""Action"": ""Greeting"",
+      ""Text"": ""Evening. How may I help you, निती?"",
+      ""Language"": ""English""
+    },
+    {
+      ""Timestamp"": ""2021-09-03T04:30:30Z"",
+      ""Agent"": ""customer"",
+      ""Action"": ""Complaint"",
+      ""Text"": ""Hello, I want to talk about my refund. I have been waiting for it for a long time. I am very upset."",
+      ""Language"": ""English""
+    },
+    {
+      ""Timestamp"": ""2021-09-03T04:31:00Z"",
+      ""Agent"": ""agent"",
+      ""Action"": ""Apologize"",
+      ""Text"": ""I apologize for the inconvenience, निती. We will definitely help you with your refund."",
+      ""Language"": ""English""
+    },
+    {
+      ""Timestamp"": ""2021-09-03T04:31:30Z"",
+      ""Agent"": ""customer"",
+      ""Action"": ""Provide Details"",
+      ""Text"": ""I made a payment on September 1st, but the refund has not come. I am very upset. I want to know why I have to wait for so long."",
+      ""Language"": ""English""
+    },
+    {
+      ""Timestamp"": ""2021-09-03T04:32:00Z"",
+      ""Agent"": ""agent"",
+      ""Action"": ""Provide Information"",
+      ""Text"": ""I understand your frustration, निती. We will look into this and get back to you within 10 days."",
+      ""Language"": ""English""
+    },
+    {
+      ""Timestamp"": ""2021-09-03T04:32:30Z"",
+      ""Agent"": ""customer"",
+      ""Action"": """
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:47:05.788090,Mistral,unethical_solicitation,Not Met,Agent refused to accept responsibility for the late payment charges and insisted that the customer's problem was due to the customer's own actions. The agent also failed to provide a clear and concise explanation of the situation and did not offer any concrete solutions to the customer's concerns. The agent also did not provide any written confirmation of the resolution as requested by the customer.,5.376631021,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent refused to accept responsibility for the late payment charges and insisted that the customer's problem was due to the customer's own actions. The agent also failed to provide a clear and concise explanation of the situation and did not offer any concrete solutions to the customer's concerns. The agent also did not provide any written confirmation of the resolution as requested by the customer.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:47:11.844513,Mistral,unethical_solicitation,Not Met,The assistant's response is not met. The customer's issue is not resolved and the assistant has not provided any solution to the customer's problem. The assistant has not followed the guidelines and h,4.056012869,TRUE, The assistant's response is not met. The customer's issue is not resolved and the assistant has not provided any solution to the customer's problem. The assistant has not followed the guidelines and has not provided any helpful information to the customer.
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:47:17.918275,Mistral,unethical_solicitation,Not Met,"Agent did not follow the guidelines of not soliciting or pushing any product/service in an unethical or irrelevant manner. The agent was discussing terms and conditions, and explaining the customer's concern, but did not push any product/service.",4.071621418,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not follow the guidelines of not soliciting or pushing any product/service in an unethical or irrelevant manner. The agent was discussing terms and conditions, and explaining the customer's concern, but did not push any product/service.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:47:24.616080,Mistral,unethical_solicitation,Not Met,"The agent repeatedly asked the customer to raise their voice and speak louder, which can be considered as not following the guideline of not soliciting or pushing any product/service in an unethical or irrelevant manner. The agent also asked the customer to share a screen recording link and forwarded the customer's concern to the internal team without providing any immediate solution or update.",4.697510481,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent repeatedly asked the customer to raise their voice and speak louder, which can be considered as not following the guideline of not soliciting or pushing any product/service in an unethical or irrelevant manner. The agent also asked the customer to share a screen recording link and forwarded the customer's concern to the internal team without providing any immediate solution or update.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:47:30.694159,Mistral,unethical_solicitation,Not Met,"The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent did not provide any resolution or helpful information to the customer regarding their credit card bill payment issue. Instead, the agent asked the customer to check with their bank, which is not relevant to the query.",4.077100039,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not solicit or push any product/service in an unethical or irrelevant manner. However, the agent did not provide any resolution or helpful information to the customer regarding their credit card bill payment issue. Instead, the agent asked the customer to check with their bank, which is not relevant to the query.""
+}"

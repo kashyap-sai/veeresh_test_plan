@@ -15,7 +15,7 @@ from typing import List, Dict, Any, Optional, Tuple
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from model_clients.base_client import BaseModelClient
-from data_loader import load_all_conversations
+from data_loader import load_csv_conversations
 
 
 class BaseTestRunner:
@@ -55,7 +55,9 @@ class BaseTestRunner:
     def load_conversations(self, max_conversations: Optional[int] = None) -> List[Dict[str, Any]]:
         """Load conversations for testing"""
         try:
-            conversations = load_all_conversations()
+            # conversations = load_csv_conversations()
+            conversations = load_csv_conversations("filtered_conversations.csv")
+
             print(f"📚 Loaded {len(conversations)} conversations for testing")
             
             if max_conversations:

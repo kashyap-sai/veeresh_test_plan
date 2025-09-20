@@ -1,0 +1,203 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:08:39.511231,Mistral,apology,Met,"Yes, this conversation does have an apology. The assistant says, \""??? ???? ???????\"" (I apologize), multiple times throughout the conversation, acknowledging the customer's frustration and attempting to resolve the issue.",14.66388297,FALSE," agent: जी, मैं माफी चाहूंगा कि आप इस चीज़ को समझ नहीं पा रहे हैं. हां, मैं आपको समझाना चाहता हूं कि आपके HDFC bank account में रेफंड रेफंड हो गया है, यदि आप रेफंड का किसी भी तरह का उपयोग करते हैं, तो आप भी रेफंड दे सकते हैं. क्योंकि रेफंड आपके कर रहे होंगे हैं, तो आप भी रेफंड दे सकते हैं."
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:08:53.300746,Mistral,apology,Not Met,"The agent did not apologize when appropriate during the conversation. There were multiple instances where an apology would have been appropriate, such as when the customer expressed dissatisfaction or inconvenience. For example, the agent could have apologized when the customer said, ""I have to make my credit card payment. I cannot take a credit score it because of your finance."" or when the customer said, ""I need the money back right now."" No apology was given in these instances.",11.78818202,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not apologize when appropriate during the conversation. There were multiple instances where an apology would have been appropriate, such as when the customer expressed dissatisfaction or inconvenience. For example, the agent could have apologized when the customer said, \""I have to make my credit card payment. I cannot take a credit score it because of your finance.\"" or when the customer said, \""I need the money back right now.\"" No apology was given in these instances.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:08:59.137777,Mistral,apology,Not Met,"The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not show empathy or apologize for the inconvenience caused to the customer due to the delay in receiving the NOC.",3.833222389,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not show empathy or apologize for the inconvenience caused to the customer due to the delay in receiving the NOC.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:09:01.546320,Mistral,apology,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.40644908,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:09:06.469609,Mistral,apology,Not Met,"The agent did not apologize for any inconvenience, service delay, or customer dissatisfaction during the conversation. The agent did not provide any apology statements as per the guidelines.",2.922811508,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not apologize for any inconvenience, service delay, or customer dissatisfaction during the conversation. The agent did not provide any apology statements as per the guidelines.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:09:14.961236,Mistral,apology,Met,"Agent apologized for the inconvenience: ""I apologize for the inconvenience"" and ""I regret the delay in resolving this issue"". The agent also offered assistance: ""Let me check the details 1 more"" and ""And additionally, I just want to inform you that it is not showing as delivered to you that you are mentioning"". The agent also tried to resolve the issue: ""I do understand but I just want to inform you that it is not showing as delivered to you that you are mentioning"".",6.489650726,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""Agent apologized for the inconvenience: \""I apologize for the inconvenience\"" and \""I regret the delay in resolving this issue\"". The agent also offered assistance: \""Let me check the details 1 more\"" and \""And additionally, I just want to inform you that it is not showing as delivered to you that you are mentioning\"". The agent also tried to resolve the issue: \""I do understand but I just want to inform you that it is not showing as delivered to you that you are mentioning\"".""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:09:19.676383,Mistral,apology,JSON Error," {
+  ""Evidence"": ""Agent apologized and offered to reverse late fees."",
+  ""Verdict"": ""Fail""
+}",2.714699507,FALSE," {
+  ""Evidence"": ""Agent apologized and offered to reverse late fees."",
+  ""Verdict"": ""Fail""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:09:26.393670,Mistral,apology,Not Met,"{
+  ""Evaluation"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the delay or inconvenience caused to the customer. Agent did not show empathy or express regret for the customer's issue. Agent ",4.714850187,TRUE," {
+  ""Evaluation"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the delay or inconvenience caused to the customer. Agent did not show empathy or express regret for the customer's issue. Agent did not offer assistance or a solution to the customer's problem.""
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:09:33.315584,Mistral,apology,Not Met,"The agent did not apologize for the inconvenience or issue faced by the customer. The customer had a problem with a product that was not working, and the agent did not offer any apology or empathy for the situation.",4.920018435,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not apologize for the inconvenience or issue faced by the customer. The customer had a problem with a product that was not working, and the agent did not offer any apology or empathy for the situation.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:09:38.701138,Mistral,apology,Not Met,"The agent did not apologize for any inconvenience, service delay, or customer dissatisfaction during the conversation. The customer expressed frustration and dissatisfaction multiple times, but the agent did not acknowledge or apologize for the situation.",3.384022951,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not apologize for any inconvenience, service delay, or customer dissatisfaction during the conversation. The customer expressed frustration and dissatisfaction multiple times, but the agent did not acknowledge or apologize for the situation.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:09:42.717702,Mistral,apology,Met,agent: I apologize for the inconvenience caused,2.016017914,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""agent: I apologize for the inconvenience caused""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:09:49.382300,Mistral,apology,Not Met,"Agent did not apologize for the inconvenience or delay in resolving the issue. The customer expressed dissatisfaction with the time taken for the payment process, but the agent did not acknowledge or apologize for the inconvenience.",4.662032366,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the inconvenience or delay in resolving the issue. The customer expressed dissatisfaction with the time taken for the payment process, but the agent did not acknowledge or apologize for the inconvenience.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:09:56.539910,Mistral,apology,Not Met,Agent did not apologize for the inconvenience or service delay. The customer was frustrated and the agent did not provide any apology or empathy.,5.157017469,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the inconvenience or service delay. The customer was frustrated and the agent did not provide any apology or empathy.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:10:05.151450,Mistral,apology,Not Met," Evidence:
+
+The agent did not apologize or express regret for any inconvenience caused to the customer. The agent did not show any empathy or understanding of the customer's situation. The agent did n",6.6100142,FALSE," Evidence:
+
+The agent did not apologize or express regret for any inconvenience caused to the customer. The agent did not show any empathy or understanding of the customer's situation. The agent did not provide any solution to the customer's problem. The agent did not take responsibility for the issue and kept blaming it on technical issues or the bank. The agent did not offer any compensation or refund to the customer for the inconvenience caused."
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:10:12.224665,Mistral,apology,Not Met,"The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not show any intent of apologizing throughout the conversation.",5.072787762,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not show any intent of apologizing throughout the conversation.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:10:18.177308,Mistral,apology,Not Met,"Agent did not apologize for the inconvenience caused to the customer due to the delay in resolving the issue. The customer expressed frustration and dissatisfaction multiple times, but the agent did not acknowledge or apologize for these feelings.",3.950328112,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the inconvenience caused to the customer due to the delay in resolving the issue. The customer expressed frustration and dissatisfaction multiple times, but the agent did not acknowledge or apologize for these feelings.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:10:20.749248,Mistral,apology,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.571517229,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:10:31.355162,Mistral,apology,Met,"The agent apologized by saying, ""We are sorry for the inconvenience being caused"". They also expressed empathy by saying, ""I understand your frustration"". These statements show that the agent followed the guideline of apologizing when appropriate.",8.603961945,TRUE," {
+    ""Value"": ""Met"",
+    ""Evidence"": ""The agent apologized by saying, \""We are sorry for the inconvenience being caused\"". They also expressed empathy by saying, \""I understand your frustration\"". These statements show that the agent followed the guideline of apologizing when appropriate.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:10:37.988408,Mistral,apology,JSON Error," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience caused. There seems to be an issue with the payment processing. I will escalate this to our technical team for further ass",4.632167578,FALSE," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience caused. There seems to be an issue with the payment processing. I will escalate this to our technical team for further assistance.
+customer: Thank you.
+agent: You're welcome."
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:10:43.696923,Mistral,apology,Not Met,"The agent did not apologize for the inconvenience or any service delay. The customer expressed dissatisfaction and frustration, but the agent did not show empathy or apologize for the issues faced by the customer.",3.705844641,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not apologize for the inconvenience or any service delay. The customer expressed dissatisfaction and frustration, but the agent did not show empathy or apologize for the issues faced by the customer.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:10:49.976180,Mistral,apology,Not Met,"The agent did not apologize for the inconvenience or service delay. The customer expressed dissatisfaction and frustration, but the agent did not address these concerns with an apology or any form of empathy.",4.277959585,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not apologize for the inconvenience or service delay. The customer expressed dissatisfaction and frustration, but the agent did not address these concerns with an apology or any form of empathy.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:10:55.483382,Mistral,apology,Not Met,"The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not provide any apology or regret for the inconvenience caused to the customer.",3.505780935,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not apologize when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. The agent did not provide any apology or regret for the inconvenience caused to the customer.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:10:57.721005,Mistral,apology,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.23713398,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:11:06.661088,Mistral,apology,Met,"Value: Met
+
+Evidence: The agent apologized for the inconvenience the customer faced and expressed regret for the issue. However, the apology was not explicitly stated in the beginning of the conversat",6.939136982,TRUE," Value: Met
+
+Evidence: The agent apologized for the inconvenience the customer faced and expressed regret for the issue. However, the apology was not explicitly stated in the beginning of the conversation. The agent did attempt to help the customer by providing information and suggesting next steps, but the customer remained frustrated and dissatisfied."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:11:13.526339,Mistral,apology,Not Met,Agent did not apologize during the conversation. Agent did not show empathy or understanding of the customer's frustration. Agent did not take responsibility for the issue and instead blamed it on network connectivity and processing time. Agent did not offer any compensation or resolution to the customer's problem.,4.863803625,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""Agent did not apologize during the conversation. Agent did not show empathy or understanding of the customer's frustration. Agent did not take responsibility for the issue and instead blamed it on network connectivity and processing time. Agent did not offer any compensation or resolution to the customer's problem.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:11:41.332979,Mistral,apology,Not Met," Output:
+{
+  ""Evidence"": ""Customer is frustrated and wants a refund for a credit card bill payment that is in processing stage. Agent tries to explain the situation and offers to forward the concern t",25.80549169,FALSE," Output:
+{
+  ""Evidence"": ""Customer is frustrated and wants a refund for a credit card bill payment that is in processing stage. Agent tries to explain the situation and offers to forward the concern to the internal team. Customer insists on a refund and does not want any further communication in English. Agent tries to provide information in Hindi but the conversation becomes unclear. Customer continues to insist on a refund and threatens to complain to RBI. Agent apologizes and reiterates that a refund is not possible due to the transaction being in processing stage. Customer continues to insist on a refund and threatens to complain to the policy department. Agent apologizes again and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated. Customer continues to insist on a refund and threatens to complain to the app support. Agent apologizes and requests the customer to wait for the payment to be updated"
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:11:48.043767,Mistral,apology,Not Met,"Agent did not apologize for the inconvenience, service delay, or customer dissatisfaction. The conversation was mostly about the customer's issue, but there was no apology from the agent.",4.709183216,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not apologize for the inconvenience, service delay, or customer dissatisfaction. The conversation was mostly about the customer's issue, but there was no apology from the agent.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:11:54.213495,Mistral,apology,Met,I apologize for the inconvenience caused. Please be assured I'll help in the best possible way.,4.168460608,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""I apologize for the inconvenience caused. Please be assured I'll help in the best possible way.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:12:00.148298,Mistral,apology,Not Met,"The agent did not apologize or express regret for any inconvenience or service delay during the conversation. The guidelines specify that an apology should be given when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. No such apology was provided in this transcript.",3.932886839,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not apologize or express regret for any inconvenience or service delay during the conversation. The guidelines specify that an apology should be given when appropriate, such as in cases of service delay, customer dissatisfaction, or inconvenience. No such apology was provided in this transcript.""
+}"

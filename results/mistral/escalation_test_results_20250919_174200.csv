@@ -1,0 +1,243 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:37:16.417887,Mistral,escalation,Met,"Ok, I apologize for the confusion. The correct JSON output for this conversation is:
+
+{
+  ""NotMet"": [
+    {
+      ""conversation"": ""customer: मैं आपसे बात कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं ",28.56628776,TRUE," Ok, I apologize for the confusion. The correct JSON output for this conversation is:
+
+{
+  ""NotMet"": [
+    {
+      ""conversation"": ""customer: मैं आपसे बात कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा हूं. मैं आपके सहयोग से कर रहा ह"
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:37:23.214708,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority as per the guidelines. Instead, they kept repeating the same information and offering to forward the concern to the internal team. No attempt was made to connect the customer with a senior or manager.",4.795912266,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority as per the guidelines. Instead, they kept repeating the same information and offering to forward the concern to the internal team. No attempt was made to connect the customer with a senior or manager.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:37:31.414829,Mistral,escalation,Not Met,The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern about not receiving the NOC for their loans. The agent tried to help by providing steps to download the NOC but did not escalate the issue when the customer was still facing difficulties.,6.199302912,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern about not receiving the NOC for their loans. The agent tried to help by providing steps to download the NOC but did not escalate the issue when the customer was still facing difficulties.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:37:34.270025,Mistral,escalation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.853789091,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:37:40.081822,Mistral,escalation,Not Met,The agent did not escalate the issue to a higher authority when the customer insisted on speaking with a senior authority. The agent did not provide any statement indicating that they would connect the customer with their senior or manager.,3.810311079,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not escalate the issue to a higher authority when the customer insisted on speaking with a senior authority. The agent did not provide any statement indicating that they would connect the customer with their senior or manager.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:37:46.077274,Mistral,escalation,Met,"The agent attempted to escalate the issue by suggesting the customer to check the application and providing the expected delivery date. However, the issue was not resolved and the customer remained unsatisfied.",3.994792223,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent attempted to escalate the issue by suggesting the customer to check the application and providing the expected delivery date. However, the issue was not resolved and the customer remained unsatisfied.""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:38:13.366783,Mistral,escalation,Met,"{
+  ""Evidence"": ""Agent did not escalate the issue to a supervisor or manager as required by the guidelines."",
+  ""Meta"": {
+    ""DialogNotice"": ""The agent did not escalate the issue to a supervisor or m",25.28781652,TRUE," {
+  ""Evidence"": ""Agent did not escalate the issue to a supervisor or manager as required by the guidelines."",
+  ""Meta"": {
+    ""DialogNotice"": ""The agent did not escalate the issue to a supervisor or manager as required by the guidelines. The agent should have said, \""I will escalate this issue to my supervisor/manager.\"" or \""I will transfer you to my supervisor/manager.\"""",
+    ""DialogEvidence"": [
+      ""agent: जी मैं दुबारा से माफी चाहूंगा।"",
+      ""customer: नहीं लिया हूं। यह credit card का पैसा है तो आप क्यों मेरा पैसा रुको"",
+      ""agent: जी मैं दुबारा से माफी चाहूंगा।"",
+      ""customer: जी जी बिल्कुल मैं समझ पा रहा हूं देखिए हम पूरी कोशिश कर रहे हैं जैसे कि आपने transaction किया था fifth September को ठीक है?"",
+      ""agent: जी जी बिल्कुल मैं समझ पा रहा हूं देखिए हमारी पूरी कोशिश"",
+      ""customer: हमको जितना जल्दी नहीं हमको अभी करवाइए हमको वह payment"",
+      ""customer: आप आप किस चीज़ किस basis में  मेरा पैसा का payment"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:38:22.288881,Mistral,escalation,Not Met,"{
+    ""Evaluation"": ""Not Met"",
+    ""Details"": {
+        ""IsEscalationHandled"": ""Yes"",
+        ""EscalationText"": ""आपको बोलो आपका superiors को मेरा\nrefund करो""
+    }
+}",6.92033124,TRUE," {
+    ""Evaluation"": ""Not Met"",
+    ""Details"": {
+        ""IsEscalationHandled"": ""Yes"",
+        ""EscalationText"": ""आपको बोलो आपका superiors को मेरा\nrefund करो""
+    }
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:38:27.574627,Mistral,escalation,Not Met,The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. They did not offer to connect the customer with their senior or manager.,3.284535646,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. They did not offer to connect the customer with their senior or manager.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:38:33.101749,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. Instead, they continued to repeat the same information without providing any solution.",3.526692629,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. Instead, they continued to repeat the same information without providing any solution.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:38:38.086728,Mistral,escalation,Not Met,The agent did not escalate the issue to a higher authority as per the guidelines. The agent tried to resolve the issue themselves and did not mention escalation at any point during the conversation.,2.983053207,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority as per the guidelines. The agent tried to resolve the issue themselves and did not mention escalation at any point during the conversation.""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:38:43.101628,Mistral,escalation,Not Met,Agent did not escalate the issue to a higher authority when unable to resolve the payment issue.,3.014556646,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not escalate the issue to a higher authority when unable to resolve the payment issue.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:38:49.508761,Mistral,escalation,Not Met,"Agent did not escalate the issue to a higher authority when unable to resolve the customer's request for foreclosure. The customer was frustrated and wanted to close the loan, but the agent did not provide the requested option.",4.406100512,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not escalate the issue to a higher authority when unable to resolve the customer's request for foreclosure. The customer was frustrated and wanted to close the loan, but the agent did not provide the requested option.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:38:57.620934,Mistral,escalation,Not Met, Evidence: The agent did not escalate the issue to a senior or supervisor when it was clear that the customer was not satisfied with the resolution provided. The agent continued to provide the same in,6.11021471,FALSE, Evidence: The agent did not escalate the issue to a senior or supervisor when it was clear that the customer was not satisfied with the resolution provided. The agent continued to provide the same information without addressing the customer's concerns about the issue being resolved in a timely manner.
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:39:14.537989,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority when unable to resolve it. The agent tried to explain the delivery timeline and requested the customer to wait, but did not offer to escalate the issue for further support.",14.916682,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority when unable to resolve it. The agent tried to explain the delivery timeline and requested the customer to wait, but did not offer to escalate the issue for further support.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:39:22.787033,Mistral,escalation,Not Met,"Agent did not escalate the issue to a higher authority when unable to resolve the customer's concern regarding a payment that was not credited to their account. The customer expressed frustration and dissatisfaction with the lack of resolution and the time it took to address the issue, but the agent did not take any action to escalate the matter.",6.248117208,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not escalate the issue to a higher authority when unable to resolve the customer's concern regarding a payment that was not credited to their account. The customer expressed frustration and dissatisfaction with the lack of resolution and the time it took to address the issue, but the agent did not take any action to escalate the matter.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:39:26.988424,Mistral,escalation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,2.199268579,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:39:33.351009,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. The agent tried to explain the eligibility criteria for the offer, but the customer was not satisfied with the explanation and felt cheated. The agent did not take any action to escalate the issue for further support.",4.360474586,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. The agent tried to explain the eligibility criteria for the offer, but the customer was not satisfied with the explanation and felt cheated. The agent did not take any action to escalate the issue for further support.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:40:04.750878,Mistral,escalation,JSON Error," agent: जी.
+customer: जी.
+customer: Hello.
+agent: जी.
+customer: आप मुझे समझा रहे हो कि मैंने पहले एक बार पैसा भेजा था.
+agent: हां, सिर्फ एक बार पैसा भेजा था.
+customer: और फिर से पैसा भेजा था.
+agent: ह",29.39919996,FALSE," agent: जी.
+customer: जी.
+customer: Hello.
+agent: जी.
+customer: आप मुझे समझा रहे हो कि मैंने पहले एक बार पैसा भेजा था.
+agent: हां, सिर्फ एक बार पैसा भेजा था.
+customer: और फिर से पैसा भेजा था.
+agent: हां, दो बार पैसा भेजा था.
+customer: और फिर से पैसा भेजा था.
+agent: हां, तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+agent: हां, तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+agent: हां, तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार पैसा भेजा था.
+customer: तीन बार प"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:40:10.544696,Mistral,escalation,Not Met,The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's payment issue. The agent tried to assist with the current issue but did not meet the guideline of escalating the issue when necessary.,3.791887999,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's payment issue. The agent tried to assist with the current issue but did not meet the guideline of escalating the issue when necessary.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:40:16.613806,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's problem. Instead, they provided various reasons for the delay and assured the customer that their team was working on it. No statement was made to connect the customer with a senior or manager.",4.067071438,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's problem. Instead, they provided various reasons for the delay and assured the customer that their team was working on it. No statement was made to connect the customer with a senior or manager.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:40:22.834265,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. The customer was insistent on receiving a refund, but the agent kept insisting on waiting until the 11th of September.",4.219331264,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority when they were unable to resolve the customer's concern. The customer was insistent on receiving a refund, but the agent kept insisting on waiting until the 11th of September.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:40:28.956854,Mistral,escalation,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,4.105243921,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:40:37.320211,Mistral,escalation,Met,"Value: Met
+Statement: ""I request you to please wait till tenth of September for the refund.""
+
+Explanation: The assistant has requested the customer to wait until the tenth of September for the refund,",6.362271547,TRUE," Value: Met
+Statement: ""I request you to please wait till tenth of September for the refund.""
+
+Explanation: The assistant has requested the customer to wait until the tenth of September for the refund, which is an escalation as per the given guidelines."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:41:10.821445,Mistral,escalation,Not Met,Agent did not escalate the issue to a senior or higher authority when the customer requested it. The customer expressed dissatisfaction with the refund being processed at 11 PM and requested a written mail confirmation to waive late fees. The agent did not provide the requested confirmation and did not escalate the issue as requested.,31.50085187,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not escalate the issue to a senior or higher authority when the customer requested it. The customer expressed dissatisfaction with the refund being processed at 11 PM and requested a written mail confirmation to waive late fees. The agent did not provide the requested confirmation and did not escalate the issue as requested.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:41:25.839444,Mistral,escalation,Not Met, No,13.01553202,FALSE, No
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:41:46.046540,Mistral,escalation,Not Met,Agent did not escalate the issue to a higher authority when the customer requested to speak with a supervisor. The agent continued to explain terms and conditions and did not address the customer's concerns about the fraud and miscommunication between credit and instamart.,18.2056284,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not escalate the issue to a higher authority when the customer requested to speak with a supervisor. The agent continued to explain terms and conditions and did not address the customer's concerns about the fraud and miscommunication between credit and instamart.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:41:52.299399,Mistral,escalation,Met,The agent successfully escalated the issue to a higher authority by forwarding the customer's concern to the internal team and providing the maximum time frame for a response. The agent also requested feedback on the conversation.,4.252490759,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent successfully escalated the issue to a higher authority by forwarding the customer's concern to the internal team and providing the maximum time frame for a response. The agent also requested feedback on the conversation.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:41:58.098728,Mistral,escalation,Not Met,"The agent did not escalate the issue to a higher authority as per the guidelines. The agent tried to resolve the issue by suggesting the customer to check with their bank, but did not mention anything about escalating the issue.",3.798003435,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not escalate the issue to a higher authority as per the guidelines. The agent tried to resolve the issue by suggesting the customer to check with their bank, but did not mention anything about escalating the issue.""
+}"

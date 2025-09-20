@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Local OpenChat API settings
-OPENCHAT_API_URL = "http://192.168.30.239:8000/chat"
+OPENCHAT_API_URL = "http://27.111.72.50:8000/chat"
 OPENCHAT_MODEL = "openchat/openchat-3.5-1210"
 OPENCHAT_MAX_TOKENS = 512  # Reduced for faster inference and focused responses
 OPENCHAT_TEMPERATURE = 0.1  # Slightly increased for better JSON formatting while keeping consistency

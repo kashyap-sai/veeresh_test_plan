@@ -151,6 +151,7 @@ def load_conversations(sample_size: int = None):
         ]
 
 def load_all_conversations():
+
     """
     Load ALL conversations from the dataset
     
@@ -158,3 +159,20 @@ def load_all_conversations():
         List of all conversation dictionaries with 'id' and 'transcript' keys
     """
     return load_conversations(sample_size=None) 
+
+def load_csv_conversations(csv_path: str = "filtered_conversations.csv"):
+    """
+    Load conversations from preprocessed CSV file
+    """
+    if not os.path.exists(csv_path):
+        raise FileNotFoundError(f"{csv_path} not found")
+    
+    df = pd.read_csv(csv_path)
+    conversations = []
+    for _, row in df.iterrows():
+        conversations.append({
+            "id": str(row["conversation_id"]),
+            "transcript": str(row["concatenated_conversation"])
+        })
+    print(f"✅ Loaded {len(conversations)} conversations from {csv_path}")
+    return conversations

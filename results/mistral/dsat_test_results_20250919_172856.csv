@@ -1,0 +1,191 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:25:48.574106,Mistral,dsat,Not Met,"Ok, I apologize for the confusion. The agent did not acknowledge the customer's dissatisfaction and did not provide any apology or reassurance. So, the response is ""Not Met"".",4.440528393,TRUE," Ok, I apologize for the confusion. The agent did not acknowledge the customer's dissatisfaction and did not provide any apology or reassurance. So, the response is ""Not Met""."
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:25:53.844322,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction multiple times, but the agent did not provide an apology or reassurance as per the guidelines.",3.268474579,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction multiple times, but the agent did not provide an apology or reassurance as per the guidelines.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:25:59.466685,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, frustration, or disappointment. The customer expressed frustration with not receiving the NOC for the loans they closed. The agent did not apologize or offer reassurance for the customer's issue.",3.621311665,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, frustration, or disappointment. The customer expressed frustration with not receiving the NOC for the loans they closed. The agent did not apologize or offer reassurance for the customer's issue.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:26:03.882205,Mistral,dsat,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,2.414500475,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:26:10.348409,Mistral,dsat,Not Met,"The customer expressed dissatisfaction with the service and the agent did not acknowledge it. The customer mentioned that the terms and conditions were not mentioned on the platform and the agent did not apologize or offer reassurance. The customer also mentioned that they would not make payments from credit cards in the future, but the agent did not address this concern or offer a solution.",4.464191675,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The customer expressed dissatisfaction with the service and the agent did not acknowledge it. The customer mentioned that the terms and conditions were not mentioned on the platform and the agent did not apologize or offer reassurance. The customer also mentioned that they would not make payments from credit cards in the future, but the agent did not address this concern or offer a solution.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:26:16.294768,Mistral,dsat,Met,The agent acknowledged the customer's dissatisfaction and apologized for the inconvenience. The agent also reassured the customer that the issue will be taken as feedback and ensured that the customer's concerns will be addressed.,3.945459604,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent acknowledged the customer's dissatisfaction and apologized for the inconvenience. The agent also reassured the customer that the issue will be taken as feedback and ensured that the customer's concerns will be addressed.""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:26:22.643394,Mistral,dsat,Met," {
+  ""Evidence"": ""Customer expressed dissatisfaction and frustration with the service. Agent acknowledged the customer's dissatisfaction and apologized. Agent provided information about the process an",4.346637964,FALSE," {
+  ""Evidence"": ""Customer expressed dissatisfaction and frustration with the service. Agent acknowledged the customer's dissatisfaction and apologized. Agent provided information about the process and the reasons for the delay."",
+  ""Value"": ""true""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:26:30.789404,Mistral,dsat,Not Met,"{
+  ""Evaluation"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction and frustration but agent did not offer an apology or express empathy. Agent did not provide a clear solution to the cust",6.145326853,TRUE," {
+  ""Evaluation"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction and frustration but agent did not offer an apology or express empathy. Agent did not provide a clear solution to the customer's problem.""
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:26:39.536746,Mistral,dsat,Not Met,"The agent failed to acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the product not charging and the inability to return it outside the return window. The agent did not apologize or offer reassurance to the customer.",6.746623993,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent failed to acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the product not charging and the inability to return it outside the return window. The agent did not apologize or offer reassurance to the customer.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:26:44.848318,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction multiple times, but the agent did not provide an apology or reassurance.",3.309403896,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction multiple times, but the agent did not provide an apology or reassurance.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:26:50.482726,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service, but the agent did not provide an apology or reassurance.",3.632977247,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service, but the agent did not provide an apology or reassurance.""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:26:55.733698,Mistral,dsat,Not Met,"Customer expressed dissatisfaction with the process and wait time, but the agent did not acknowledge it or offer an apology or reassurance.",3.249742746,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction with the process and wait time, but the agent did not acknowledge it or offer an apology or reassurance.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:27:03.120732,Mistral,dsat,Not Met,Customer expressed dissatisfaction with the service and the agent did not acknowledge it. The customer mentioned issues with the credit cash option being disabled and the agent did not apologize or offer reassurance. The agent also did not provide a solution to the customer's problem and kept asking the customer to wait for the process to be completed.,5.385330915,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction with the service and the agent did not acknowledge it. The customer mentioned issues with the credit cash option being disabled and the agent did not apologize or offer reassurance. The agent also did not provide a solution to the customer's problem and kept asking the customer to wait for the process to be completed.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:27:10.520849,Mistral,dsat,Not Met," Evidence: The agent did not acknowledge the customer's dissatisfaction or frustration, nor did they offer any apology or reassurance. The agent focused on providing information about the transaction ",5.399986267,FALSE," Evidence: The agent did not acknowledge the customer's dissatisfaction or frustration, nor did they offer any apology or reassurance. The agent focused on providing information about the transaction and the process, but did not address the customer's concerns about the late fee charges or the reason for the delay. The customer expressed frustration multiple times, but the agent did not respond with empathy or offer a solution to the customer's problem."
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:27:15.886321,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed frustration with the delivery date and lack of communication, but the agent did not apologize or offer reassurance.",3.363500118,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed frustration with the delivery date and lack of communication, but the agent did not apologize or offer reassurance.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:27:22.469169,Mistral,dsat,Not Met,"Customer expressed dissatisfaction and frustration multiple times, but the agent did not acknowledge it or apologize. The agent also did not provide a clear resolution or timeline for the customer's issue. The customer mentioned they want their money back, but the agent did not address this concern.",4.582540035,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction and frustration multiple times, but the agent did not acknowledge it or apologize. The agent also did not provide a clear resolution or timeline for the customer's issue. The customer mentioned they want their money back, but the agent did not address this concern.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:27:24.853917,Mistral,dsat,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.383043051,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:27:30.136442,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service and felt cheated, but the agent did not provide an apology or reassurance.",3.281211138,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service and felt cheated, but the agent did not provide an apology or reassurance.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:27:41.542734,Mistral,dsat,JSON Error," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience you have faced. We understand your frustration and will do our best to help you. You mentioned that you made a payment of ",9.405126572,FALSE," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience you have faced. We understand your frustration and will do our best to help you. You mentioned that you made a payment of INR 500 using the Bajaj Finserv EMI Network Card. Can you please provide the transaction ID or any other details related to the transaction so that we can look into it further?"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:27:47.734636,Mistral,dsat,Not Met,"The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service and mentioned the inconvenience caused by the technical issue. The agent did not apologize or offer reassurance in response to the customer's concerns.",4.190953016,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not acknowledge the customer's dissatisfaction, anger, frustration, or disappointment. The customer expressed dissatisfaction with the service and mentioned the inconvenience caused by the technical issue. The agent did not apologize or offer reassurance in response to the customer's concerns.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:27:55.998112,Mistral,dsat,Not Met,"Customer expressed dissatisfaction multiple times, but the agent did not acknowledge it. Examples include: 'It's just stupid', 'It's a very unfortunate scenario', 'I don't know how to trust you', 'You have given an offer, I have taken the opportunity to take the offer, now you are saying it's a scenario which never happened and it is the first time in history it's happening.' The agent did not apologize or reassure the customer in response to their dissatisfaction.",6.262471676,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction multiple times, but the agent did not acknowledge it. Examples include: 'It's just stupid', 'It's a very unfortunate scenario', 'I don't know how to trust you', 'You have given an offer, I have taken the opportunity to take the offer, now you are saying it's a scenario which never happened and it is the first time in history it's happening.' The agent did not apologize or reassure the customer in response to their dissatisfaction.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:28:07.589195,Mistral,dsat,Not Met,"The agent failed to acknowledge the customer's dissatisfaction, frustration, or disappointment. The customer expressed their dissatisfaction multiple times, but the agent did not provide an apology or reassurance. Examples include: 'Sir, already you take 3 days', 'I can't you refund refund me I will pay otherwise', 'Sir, already I informing credit credit card company is very', 'Sir, I can't', 'Sir, I don't want please refund or pay the bill otherwise I don't want anything', 'I paid it will not  reflect my amount in card?', 'How many times I told next month time I already give 3 days', 'Why recent', 'Sir, I don't want your sorry sir, please', 'today I want money', 'I don't don't take any'",9.589219093,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent failed to acknowledge the customer's dissatisfaction, frustration, or disappointment. The customer expressed their dissatisfaction multiple times, but the agent did not provide an apology or reassurance. Examples include: 'Sir, already you take 3 days', 'I can't you refund refund me I will pay otherwise', 'Sir, already I informing credit credit card company is very', 'Sir, I can't', 'Sir, I don't want please refund or pay the bill otherwise I don't want anything', 'I paid it will not  reflect my amount in card?', 'How many times I told next month time I already give 3 days', 'Why recent', 'Sir, I don't want your sorry sir, please', 'today I want money', 'I don't don't take any'""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:28:10.218561,Mistral,dsat,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.628514767,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:28:19.402983,Mistral,dsat,Met,"Value: Met
+
+Evidence: The agent acknowledged the customer's frustration and expressed regret for the inconvenience caused. However, the customer did not receive a clear apology or reassurance from the",7.183393002,TRUE," Value: Met
+
+Evidence: The agent acknowledged the customer's frustration and expressed regret for the inconvenience caused. However, the customer did not receive a clear apology or reassurance from the agent. The customer expressed dissatisfaction multiple times, but the agent did not provide an explicit apology or reassurance."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:28:26.570138,Mistral,dsat,Not Met,Customer expressed dissatisfaction with the late refund and the inconvenience caused by the delay. Agent did not acknowledge or apologize for the customer's dissatisfaction or frustration. Agent did not offer any compensation or additional assistance to make up for the inconvenience. Agent did not show empathy or understanding of the customer's situation.,5.16610527,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Customer expressed dissatisfaction with the late refund and the inconvenience caused by the delay. Agent did not acknowledge or apologize for the customer's dissatisfaction or frustration. Agent did not offer any compensation or additional assistance to make up for the inconvenience. Agent did not show empathy or understanding of the customer's situation.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:28:34.374062,Mistral,dsat,Met,"The assistant's response is Met. The customer expressed dissatisfaction and frustration, but the assistant acknowledged the customer's feelings and did not ignore them. The assistant provided informat",5.802545786,TRUE," The assistant's response is Met. The customer expressed dissatisfaction and frustration, but the assistant acknowledged the customer's feelings and did not ignore them. The assistant provided information about the payment processing stage and the refund policy. The assistant also offered to forward the customer's concern to the internal team for further assistance."
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:28:41.515572,Mistral,dsat,Not Met,Agent did not acknowledge customer's dissatisfaction or apologize. Agent did not address the customer's concerns about the fraud and miscommunication between credit and instamart. Agent did not offer to escalate the issue to a supervisor.,5.139585972,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not acknowledge customer's dissatisfaction or apologize. Agent did not address the customer's concerns about the fraud and miscommunication between credit and instamart. Agent did not offer to escalate the issue to a supervisor.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:28:47.845618,Mistral,dsat,Not Met,"The agent did not acknowledge any dissatisfaction, anger, frustration, or disappointment expressed by the customer. The customer mentioned issues with the CRED app, but the agent did not apologize or provide reassurance.",4.32867074,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not acknowledge any dissatisfaction, anger, frustration, or disappointment expressed by the customer. The customer mentioned issues with the CRED app, but the agent did not apologize or provide reassurance.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:28:54.535036,Mistral,dsat,Not Met,"The agent did not acknowledge any dissatisfaction, anger, frustration, or disappointment expressed by the customer. The customer mentioned issues with making credit card bill payments and being asked to check with the bank, but the agent did not provide an apology or reassurance.",4.689141512,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not acknowledge any dissatisfaction, anger, frustration, or disappointment expressed by the customer. The customer mentioned issues with making credit card bill payments and being asked to check with the bank, but the agent did not provide an apology or reassurance.""
+}"

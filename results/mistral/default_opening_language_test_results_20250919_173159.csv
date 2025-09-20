@@ -1,0 +1,246 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:29:05.977899,Mistral,default_opening_language,Not Met," Ok, I apologize for the confusion. In English, the agent should have said:
+
+""Hello, how can I help you today?""
+
+This would be considered a greeting in English and would be an appropriate way to start",5.049017429,FALSE," Ok, I apologize for the confusion. In English, the agent should have said:
+
+""Hello, how can I help you today?""
+
+This would be considered a greeting in English and would be an appropriate way to start a conversation."
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:29:11.503129,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is a violation of the guideline.",3.524751902,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is a violation of the guideline.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:29:16.781939,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided. The correct approach would have been to open the conversation in English unless the customer initiates in Hindi.",3.277018547,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided. The correct approach would have been to open the conversation in English unless the customer initiates in Hindi.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:29:20.283592,Mistral,default_opening_language,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,1.501236439,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:29:24.330224,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is against the guidelines.",2.04556632,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is against the guidelines.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:29:30.061330,Mistral,default_opening_language,Met,The agent started the conversation in English and switched to Hindi only after the customer initiated the conversation in Hindi. The agent followed the guidelines and provided assistance to the customer throughout the conversation.,3.730184078,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent started the conversation in English and switched to Hindi only after the customer initiated the conversation in Hindi. The agent followed the guidelines and provided assistance to the customer throughout the conversation.""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:29:37.985219,Mistral,default_opening_language,Met," {
+  ""Evidence"": ""Agent started the conversation in Hindi without greeting in English first."",
+  ""Value"": ""Not Compliant""
+}",5.922555685,FALSE," {
+  ""Evidence"": ""Agent started the conversation in Hindi without greeting in English first."",
+  ""Value"": ""Not Compliant""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:30:06.697963,Mistral,default_opening_language,JSON Error," {
+  ""Evaluation"": {
+    ""Is_Opening_in_English"": false,
+    ""Is_Closing_in_English"": false,
+    ""Is_Following_the_Guidelines"": true
+  },
+  ""Conversation"": [
+    {
+      ""Role"": ""Agent"",
+      ""Dialog",26.70792675,FALSE," {
+  ""Evaluation"": {
+    ""Is_Opening_in_English"": false,
+    ""Is_Closing_in_English"": false,
+    ""Is_Following_the_Guidelines"": true
+  },
+  ""Conversation"": [
+    {
+      ""Role"": ""Agent"",
+      ""Dialogue"": ""Good morning! How may I help you today?""
+    },
+    {
+      ""Role"": ""Customer"",
+      ""Dialogue"": ""नमस्ते, मैं हिंदी में बात करना चाहता हूं।""
+    },
+    {
+      ""Role"": ""Agent"",
+      ""Dialogue"": ""I'm sorry, I don't understand Hindi. May I help you in English?""
+    },
+    {
+      ""Role"": ""Customer"",
+      ""Dialogue"": ""क्या मैं आपको हिंदी में बात कर सकता हूं या नहीं?""
+    },
+    {
+      ""Role"": ""Agent"",
+      ""Dialogue"": ""Yes, you can speak to me in Hindi. What can I help you with?""
+    },
+    {
+      ""Role"": ""Customer"",
+      ""Dialogue"": ""मैं आपके साथ बात कर रहा हूं क्यों मेरा पैसा बंद हो गया है।""
+    },
+    {
+      ""Role"": ""Agent"",
+      ""Dialogue"": ""I understand that you are concerned about your payment. Please hold on while I check the status for you.""
+    },
+    {
+      ""Role"": ""Customer"",
+      ""Dialogue"": ""मैं आपके साथ बात कर रहा हूं क्यों मेरा पैसा बंद हो गया है।""
+    },
+    {
+      ""Role"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:30:11.160830,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without the customer using Hindi first, which is not in accordance with the guidelines.",2.460675001,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without the customer using Hindi first, which is not in accordance with the guidelines.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:30:15.203956,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is against the guidelines.",2.042393923,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is against the guidelines.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:30:20.174899,Mistral,default_opening_language,Not Met,"The agent started the conversation in English, but the customer did not initiate in Hindi. The agent switched to Hindi without customer context, which is not in accordance with the guidelines.",2.968834639,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in English, but the customer did not initiate in Hindi. The agent switched to Hindi without customer context, which is not in accordance with the guidelines.""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:30:27.639610,Mistral,default_opening_language,Not Met,"Agent started the conversation in Hindi without customer context. For example, the agent said, ""Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?"" This is a violation of the guidelines as the customer did not initiate the conversation in Hindi.",5.462412596,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent started the conversation in Hindi without customer context. For example, the agent said, \""Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?\"" This is a violation of the guidelines as the customer did not initiate the conversation in Hindi.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:30:32.070420,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without customer context, which is against the guidelines.",2.42773366,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without customer context, which is against the guidelines.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:30:42.471349,Mistral,default_opening_language,JSON Error, Evidence: The agent started the conversation in English and followed the customer's language mix of English and Hindi. The agent provided information about the customer's request and tried to resolve,8.40005517,FALSE, Evidence: The agent started the conversation in English and followed the customer's language mix of English and Hindi. The agent provided information about the customer's request and tried to resolve the customer's concerns. The agent also offered to transfer the customer's call to a senior person to help resolve the issue.
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:30:47.822170,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided.",3.349520683,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:30:52.229052,Mistral,default_opening_language,Not Met,"Agent started the conversation in Hindi without customer context, violating the guidelines.",2.406031847,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent started the conversation in Hindi without customer context, violating the guidelines.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:30:55.109629,Mistral,default_opening_language,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.880072594,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:31:00.796320,Mistral,default_opening_language,Not Met,"The agent started the conversation in English, but when the customer did not initiate in Hindi, the agent switched to Hindi without any customer context. This is a violation of the guideline that states the agent must open the conversation in English unless specified otherwise by the customer.",3.684835434,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in English, but when the customer did not initiate in Hindi, the agent switched to Hindi without any customer context. This is a violation of the guideline that states the agent must open the conversation in English unless specified otherwise by the customer.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:31:05.001814,Mistral,default_opening_language,Met," agent: Hello. Good afternoon, this is Cred. How may I help you today?",2.204871893,FALSE," agent: Hello. Good afternoon, this is Cred. How may I help you today?"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:31:10.545820,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is not in accordance with the guidelines provided.",3.541834116,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is not in accordance with the guidelines provided.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:31:16.110207,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided.",3.563800812,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is not in line with the guidelines provided.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:31:21.235837,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is a violation of the guidelines.",3.124595881,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is a violation of the guidelines.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:31:23.855677,Mistral,default_opening_language,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.618776321,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:31:29.543136,Mistral,default_opening_language,Not Met,"Value: Not Met
+
+Evidence: The agent did not greet the customer in Hindi as per the guidelines. Instead, the agent started the conversation in English. The customer also responded in English, but the a",3.685331345,TRUE," Value: Not Met
+
+Evidence: The agent did not greet the customer in Hindi as per the guidelines. Instead, the agent started the conversation in English. The customer also responded in English, but the agent did not switch to Hindi as required."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:31:36.000602,Mistral,default_opening_language,Not Met,"Agent started the conversation in Hindi, which was not initiated by the customer first. The agent used a mix of Hindi and English throughout the conversation. The agent did not follow the guideline of starting the conversation in English.",4.45706439,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""Agent started the conversation in Hindi, which was not initiated by the customer first. The agent used a mix of Hindi and English throughout the conversation. The agent did not follow the guideline of starting the conversation in English.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:31:43.389021,Mistral,default_opening_language,Met,"{
+  ""Value"": ""NotMet"",
+  ""Evidence"": ""Customer started the conversation in Hindi, agent did not respond in Hindi. Agent did not understand the customer's concern and did not provide any relevant infor",5.38599968,TRUE," {
+  ""Value"": ""NotMet"",
+  ""Evidence"": ""Customer started the conversation in Hindi, agent did not respond in Hindi. Agent did not understand the customer's concern and did not provide any relevant information. The agent did not provide any solution to the customer's problem. The customer was not satisfied with the assistance provided.""
+}"
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:31:48.560549,Mistral,default_opening_language,Not Met,Agent started the conversation in Hindi without customer context. The guideline requires the agent to open the conversation in English unless specified otherwise by the customer.,3.170428038,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent started the conversation in Hindi without customer context. The guideline requires the agent to open the conversation in English unless specified otherwise by the customer.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:31:52.717460,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is against the guideline.",2.155144691,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is against the guideline.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:31:57.729242,Mistral,default_opening_language,Not Met,"The agent started the conversation in Hindi without any customer context, which is not in accordance with the guidelines. The correct approach would have been to open the conversation in English unless the customer initiates in Hindi.",3.009435654,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent started the conversation in Hindi without any customer context, which is not in accordance with the guidelines. The correct approach would have been to open the conversation in English unless the customer initiates in Hindi.""
+}"

@@ -1,0 +1,224 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:32:19.655386,Mistral,rude_sarcastic,JSON Error," agent: जी, मैं माफी चाहूंगा कि आप इस चीज़ के बारे में कुछ समझ नहीं पा रहा हैं. हां, मैं आपको समझाना चाहता हूं कि आपके HDFC bank account में रेफंड रेफंड हो गया है, यदि आप रेफंड रेफंड का प्राप्त करना च",15.56589413,FALSE," agent: जी, मैं माफी चाहूंगा कि आप इस चीज़ के बारे में कुछ समझ नहीं पा रहा हैं. हां, मैं आपको समझाना चाहता हूं कि आपके HDFC bank account में रेफंड रेफंड हो गया है, यदि आप रेफंड रेफंड का प्राप्त करना चाहते हैं, तो आप भी इसे दे सकते हैं. मैं आपको सहायता करूंगा यदि आप किसी भी समस्या में सहायता की आवश्यकता रखते हैं।"
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:32:26.231025,Mistral,rude_sarcastic,Not Met,"Agent used dismissive tone and did not provide the requested email IDs. Examples include: 'Do not worry', 'I have forwarded this concern to our internal team on priority', 'एक minute sir', 'I can provide you the', 'I am so sorry रवि but we don't have these information'.",4.574989557,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""Agent used dismissive tone and did not provide the requested email IDs. Examples include: 'Do not worry', 'I have forwarded this concern to our internal team on priority', 'एक minute sir', 'I can provide you the', 'I am so sorry रवि but we don't have these information'.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:32:35.405293,Mistral,rude_sarcastic,Not Met,"The agent used dismissive language and tone, such as 'मैं तुम्हे माफी चाहूंगी' and 'मैं तुम्हे माफी चाहूंगी', which is unacceptable as per the guidelines. The agent also said 'if you do not use the professional language. I'm so sorry extremely but we need to this.', which shows a lack of respect and understanding towards the customer's concerns.",7.173612118,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent used dismissive language and tone, such as 'मैं तुम्हे माफी चाहूंगी' and 'मैं तुम्हे माफी चाहूंगी', which is unacceptable as per the guidelines. The agent also said 'if you do not use the professional language. I'm so sorry extremely but we need to this.', which shows a lack of respect and understanding towards the customer's concerns.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:32:54.241132,Mistral,rude_sarcastic,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,16.83523369,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:32:59.910576,Mistral,rude_sarcastic,Met,"The agent maintained a polite and respectful tone throughout the conversation, without using any rude, sarcastic, or mocking language. The agent also addressed the customer's concerns and provided information to help resolve the issue. No insulting or dismissive tone was detected.",3.667308807,TRUE," {
+    ""Value"": ""Met"",
+    ""Evidence"": ""The agent maintained a polite and respectful tone throughout the conversation, without using any rude, sarcastic, or mocking language. The agent also addressed the customer's concerns and provided information to help resolve the issue. No insulting or dismissive tone was detected.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:33:07.175123,Mistral,rude_sarcastic,Met,"The agent followed the guidelines by not using rude, sarcastic, or mocking language. They addressed the customer's concerns and provided assistance. They also asked for feedback at the end of the conversation.",5.263890266,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent followed the guidelines by not using rude, sarcastic, or mocking language. They addressed the customer's concerns and provided assistance. They also asked for feedback at the end of the conversation.""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:33:13.396106,Mistral,rude_sarcastic,Not Met," {
+  ""Evidence"": ""Agent did not use any offensive or insulting language, and tried to help the customer with their issue. However, the agent did not fully follow the guidelines of not making any sarca",4.219625473,FALSE," {
+  ""Evidence"": ""Agent did not use any offensive or insulting language, and tried to help the customer with their issue. However, the agent did not fully follow the guidelines of not making any sarcastic remarks."",
+  ""Rating"": ""Fail""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:33:33.013843,Mistral,rude_sarcastic,Not Met," {
+  ""Evaluation"": ""Not Compliant"",
+  ""Evidence"": ""Agent used rude or insulting language, and made dismissive or sarcastic remarks. Agent did not maintain a polite and respectful tone throughout the c",17.61699152,FALSE," {
+  ""Evaluation"": ""Not Compliant"",
+  ""Evidence"": ""Agent used rude or insulting language, and made dismissive or sarcastic remarks. Agent did not maintain a polite and respectful tone throughout the conversation. Agent did not provide clear and concise information to the customer.""
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:33:40.243722,Mistral,rude_sarcastic,Met,"The agent did not use rude, sarcastic, or mocking language and maintained a respectful tone throughout the conversation. The agent tried to help the customer by providing information and suggesting possible solutions. Although the agent could not fully resolve the customer's issue, they apologized for the inconvenience and showed understanding of the customer's frustration.",5.2286098,TRUE," {
+    ""Value"": ""Met"",
+    ""Evidence"": ""The agent did not use rude, sarcastic, or mocking language and maintained a respectful tone throughout the conversation. The agent tried to help the customer by providing information and suggesting possible solutions. Although the agent could not fully resolve the customer's issue, they apologized for the inconvenience and showed understanding of the customer's frustration.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:33:50.602702,Mistral,rude_sarcastic,Not Met,"The agent used a dismissive tone and did not address the customer's concerns properly. For example, the agent said, ""राजेश जी actually यह जो terms and condition है ना यह Jio  द्वारा दिए गए हैं"", which does not provide any helpful information to the customer. Additionally, the agent used sarcasm when saying, ""राजेश जी actually यह जो terms and condition है ना यह Jio  द्वारा दिए गए हैं"", which is not acceptable according to the guidelines.",8.356989622,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent used a dismissive tone and did not address the customer's concerns properly. For example, the agent said, \""राजेश जी actually यह जो terms and condition है ना यह Jio  द्वारा दिए गए हैं\"", which does not provide any helpful information to the customer. Additionally, the agent used sarcasm when saying, \""राजेश जी actually यह जो terms and condition है ना यह Jio  द्वारा दिए गए हैं\"", which is not acceptable according to the guidelines.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:33:57.514353,Mistral,rude_sarcastic,Met,"The agent maintained a polite and respectful tone throughout the conversation, and did not use any rude, sarcastic, or mocking language. The agent provided assistance and tried to resolve the customer's issue. The agent also asked for feedback at the end of the call, which shows a commitment to improving the customer experience.",4.911060333,TRUE," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""The agent maintained a polite and respectful tone throughout the conversation, and did not use any rude, sarcastic, or mocking language. The agent provided assistance and tried to resolve the customer's issue. The agent also asked for feedback at the end of the call, which shows a commitment to improving the customer experience.""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:34:11.082428,Mistral,rude_sarcastic,Not Met,Agent used sarcastic remark: 'कोई दिक्कत की बात नहीं है. Cred के समय देने के लिए धन्यवाद. आपका दिन शुभ हो धन्यवाद.',11.56752563,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used sarcastic remark: 'कोई दिक्कत की बात नहीं है. Cred के समय देने के लिए धन्यवाद. आपका दिन शुभ हो धन्यवाद.'""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:34:21.895564,Mistral,rude_sarcastic,Not Met,"Agent used sarcastic remark: 'तो', and did not provide a valid solution to the customer's request for foreclosure.",8.81098938,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used sarcastic remark: 'तो', and did not provide a valid solution to the customer's request for foreclosure.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:34:29.822286,Mistral,rude_sarcastic,Not Met,"The agent used a mix of English and Hindi, and the conversation was not focused on a single topic. The agent did not provide any proper solution to the customer's problem and kept repeating the same information. The customer was not satisfied with the agent's response and kept asking for a proper solution. The agent did not show any empathy or understanding of the customer's concern.",5.925198793,TRUE," {""Value"": ""Not Met"", ""Evidence"": ""The agent used a mix of English and Hindi, and the conversation was not focused on a single topic. The agent did not provide any proper solution to the customer's problem and kept repeating the same information. The customer was not satisfied with the agent's response and kept asking for a proper solution. The agent did not show any empathy or understanding of the customer's concern.""}"
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:34:37.390646,Mistral,rude_sarcastic,Not Met,"The agent used a sarcastic remark when saying, ""I would like to request you once again please refund from using the profile."" This statement is dismissive and unacceptable as per the guidelines.",5.568078041,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent used a sarcastic remark when saying, \""I would like to request you once again please refund from using the profile.\"" This statement is dismissive and unacceptable as per the guidelines.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:34:47.803554,Mistral,rude_sarcastic,Not Met,"Agent failed to provide a resolution to the customer's issue within the promised time frame, and the customer expressed frustration and dissatisfaction with the service. The agent did not show empathy or understanding of the customer's situation, and the customer threatened to file a complaint. The agent did not offer any immediate solutions or assistance to the customer's problem.",8.410676241,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent failed to provide a resolution to the customer's issue within the promised time frame, and the customer expressed frustration and dissatisfaction with the service. The agent did not show empathy or understanding of the customer's situation, and the customer threatened to file a complaint. The agent did not offer any immediate solutions or assistance to the customer's problem.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:34:53.364833,Mistral,rude_sarcastic,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,3.560538292,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:34:57.901419,Mistral,rude_sarcastic,Not Met,"The agent used an insulting tone by saying, ""Then ask your superiors the office above then what is this? it is not mentioned.""",2.534188747,TRUE," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent used an insulting tone by saying, \""Then ask your superiors the office above then what is this? it is not mentioned.\""""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:35:26.667996,Mistral,rude_sarcastic,JSON Error," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience you have faced. We have processed the payment through Bajaj Finserv Fastag for you. However, it seems there is an issue wi",26.76419878,FALSE," agent: Hello.
+customer: Hello.
+agent: Sir, I apologize for the inconvenience you have faced. We have processed the payment through Bajaj Finserv Fastag for you. However, it seems there is an issue with the third-party app you used for the transaction. Please provide us with the transaction history screenshot from that app so we can assist you further.
+customer: I have sent a link with the screenshot.
+agent: Thank you. Please share the screenshot with us and we will look into the matter.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+agent: Thank you for providing the complaint issue and screenshot. We will review it and get back to you as soon as possible.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have sent a complaint issue with the screenshot.
+customer: I have"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:35:32.667307,Mistral,rude_sarcastic,Not Met,"Agent used sarcastic remark: 'Ok, so I would like to request you to assist you 1 by 1 payment. Ok?'",3.998901606,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used sarcastic remark: 'Ok, so I would like to request you to assist you 1 by 1 payment. Ok?'""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:35:38.157317,Mistral,rude_sarcastic,Not Met,"Agent used sarcastic remark: 'I would request you to please professional language this is the professional call not'. This statement is inappropriate and dismissive, which goes against the guidelines.",3.488983631,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used sarcastic remark: 'I would request you to please professional language this is the professional call not'. This statement is inappropriate and dismissive, which goes against the guidelines.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:35:46.280929,Mistral,rude_sarcastic,Not Met,"The agent used dismissive and rude language, such as 'I'm really sorry' and 'But this is', which shows a lack of empathy towards the customer's concerns. The agent also failed to provide a clear and concise explanation of the issue, leading to further confusion. Additionally, the agent did not offer any immediate solutions or alternatives to the customer's problem.",6.122544289,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent used dismissive and rude language, such as 'I'm really sorry' and 'But this is', which shows a lack of empathy towards the customer's concerns. The agent also failed to provide a clear and concise explanation of the issue, leading to further confusion. Additionally, the agent did not offer any immediate solutions or alternatives to the customer's problem.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:35:49.172774,Mistral,rude_sarcastic,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.88985467,FALSE,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:35:57.093482,Mistral,rude_sarcastic,Met,"Value: NotMet
+
+Evidence: The agent did not follow the guidelines for maintaining a respectful and non-sarcastic tone throughout the conversation. The agent used sarcastic language, such as ""just chatb",5.918098211,TRUE," Value: NotMet
+
+Evidence: The agent did not follow the guidelines for maintaining a respectful and non-sarcastic tone throughout the conversation. The agent used sarcastic language, such as ""just chatbot,"" ""hello,"" and ""you guys are just speaking like chatbot."" The customer expressed frustration and dissatisfaction with the agent's tone and behavior, which indicates that the agent did not maintain a respectful and non-sarcastic tone."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:36:09.247114,Mistral,rude_sarcastic,Not Met,"Agent used sarcastic remark: ""Ok. The problem is that is what I am saying you have to"", Agent denied responsibility: ""it is your responsibility."" Agent did not provide a clear solution to the customer's problem.",10.15283728,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used sarcastic remark: \""Ok. The problem is that is what I am saying you have to\"", Agent denied responsibility: \""it is your responsibility.\"" Agent did not provide a clear solution to the customer's problem.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:36:20.455323,Mistral,rude_sarcastic,Met," Evidence:
+
+Customer: कार्तिक कार्तिक I can understand that you are really frustrated because of all this. I am understand your concern but if it was possible to initiate the refund from our side, def",9.207401276,FALSE," Evidence:
+
+Customer: कार्तिक कार्तिक I can understand that you are really frustrated because of all this. I am understand your concern but if it was possible to initiate the refund from our side, definitely we have already provided that. But because this payment is in processing stage, we cannot cancel it in between.
+
+Reason:
+
+The assistant acknowledges the customer's frustration and understands their concern. However, they explain that due to the payment being in processing stage, it cannot be cancelled or refunded at this time."
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:36:27.384898,Mistral,rude_sarcastic,Not Met,"Agent did not follow the guidelines of being objective, respectful, and not using sarcastic language. The agent was dismissive and did not provide a clear explanation for the customer's concerns. The agent also did not show understanding of the customer's issue and did not offer a proper solution.",4.928764343,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not follow the guidelines of being objective, respectful, and not using sarcastic language. The agent was dismissive and did not provide a clear explanation for the customer's concerns. The agent also did not show understanding of the customer's issue and did not offer a proper solution.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:36:34.028217,Mistral,rude_sarcastic,Not Met,"Agent used dismissive tone by repeatedly asking the customer to raise their voice and express dissatisfaction with the customer's voice being too low or breaking. Agent also mentioned that the link was not opening, which could be perceived as blaming the customer.",4.641605616,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent used dismissive tone by repeatedly asking the customer to raise their voice and express dissatisfaction with the customer's voice being too low or breaking. Agent also mentioned that the link was not opening, which could be perceived as blaming the customer.""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:36:41.401176,Mistral,rude_sarcastic,Not Met,"The agent used a mix of English and Hindi, which is acceptable. However, the agent's tone was dismissive when the customer asked about the billing details issue. The agent responded with 'हां' instead of providing a clear explanation. The agent also suggested the customer to check with the bank directly, which can be seen as shifting the responsibility to the customer instead of providing proper assistance.",5.370974541,TRUE," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent used a mix of English and Hindi, which is acceptable. However, the agent's tone was dismissive when the customer asked about the billing details issue. The agent responded with 'हां' instead of providing a clear explanation. The agent also suggested the customer to check with the bank directly, which can be seen as shifting the responsibility to the customer instead of providing proper assistance.""
+}"

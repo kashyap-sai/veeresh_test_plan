@@ -1,0 +1,272 @@
+conversation_id,transcript_length,transcript_preview,timestamp,model_name,test_type,result,evidence,response_time,success,raw_response
+000fde2f-260a-41df-8dd2-f4e936578ed7,8191,"customer: Ok
+agent: Good
+agent: Good evening. This is हर्ष. I'm here to assist you today. Am I speaking with पर?
+customer: Yes yes.
+agent: Thank you so much for confirming your name पर. परंतु as I can...",2025-09-19T17:47:40.066100,Mistral,feedback_pitch,JSON Error," agent: Ok, I apologize for the confusion. I understand that you want to provide feedback about your experience. Please go ahead and share your feedback.",3.034926176071167,False," agent: Ok, I apologize for the confusion. I understand that you want to provide feedback about your experience. Please go ahead and share your feedback."
+05f740a8-14a9-4ad4-9f64-6a42ff4a08ea,4856,"agent: Good afternoon this is दिव्या, I am here to assist you today. Am I speaking with रवि?
+customer: I need my money refunded back  because I have to make my credit card payment. I cannot call my cr...",2025-09-19T17:47:43.942904,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,1.8741438388824463,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+0b4a4181-a262-4d2a-b17b-1479d08fc8b5,5611,"agent: Very good morning. This is करना. I'm here to assist you today. Am I speaking with सत्य
+customer: Yeah,  speaking.
+agent: you जतिन  for confirming your name. As I can see your concern is related...",2025-09-19T17:47:48.011813,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.0671229362487793,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+0ba2aaa9-a265-4115-89b3-77369627df12,10618,"agent: Good afternoon. My name is. I am here to assist you today. Am I speaking with देवेंद्र
+customer: Yes.
+agent: Thank you for your confirmation. As I can see you have raised a concern that your pa...",2025-09-19T17:47:50.293967,Mistral,feedback_pitch,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,0.2749960422515869,False,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+1204ef1f-86dc-4c33-9f69-fac48416077a,4544,"agent: Good afternoon.
+agent: This is  calling you from Cred on a recorded line. Am I speaking with श्रेया?
+customer: Yeah, this charges.
+agent: you for confirming your name श्रेयस.
+agent: श्रेयाश, yo...",2025-09-19T17:47:54.243084,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,1.9474613666534424,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+197b690e-8aad-4fe0-9fcf-1d51c5091014,5908,"agent: Good evening, this is  I am here to assist you. Am I speaking to सुमित?
+customer: यह मेरा दो से तीन order हो गया है sir जो आप  में भेज रहे हैं वह deliver नहीं हो रहा है लेकिन वहां पर deliver बो...",2025-09-19T17:47:58.385872,Mistral,feedback_pitch,Met,"Before ending this call, may I request you to share your valuable feedback?",2.141653299331665,True," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""Before ending this call, may I request you to share your valuable feedback?""
+}"
+1ba09b3b-ffaf-41da-8736-c38217e06362,7229,"agent: Good evening, this is अनु, I am here to assist you today. Am I talking to सुबह जी मुखर्जी?
+customer: हां मैं बोल रहा था कि यह जो मैंने payment किया था in  credit card का payment
+customer: यह अभ...",2025-09-19T17:48:03.192869,Mistral,feedback_pitch,JSON Error," {
+  ""evidence"": ""Customer did not receive a feedback request at the end of the conversation."",
+  ""rating"": ""Fail""
+}",2.804976463317871,False," {
+  ""evidence"": ""Customer did not receive a feedback request at the end of the conversation."",
+  ""rating"": ""Fail""
+}"
+1d1d526e-f87a-463c-a603-57b760751f46,8030,"agent: morning, जी.
+agent: Am I speaking with रवि?
+customer: हिंदी में बात करो आप लोग मेरा problem सालों करते नहीं करते  तो हो  कि आप इंसान है general है आप लोग चार तारीख से मैं recharge करके मेरा pho...",2025-09-19T17:48:24.030568,Mistral,feedback_pitch,JSON Error," {
+  ""Evaluation"": {
+    ""is_feedback_requested"": false,
+    ""is_response_appropriate"": false,
+    ""response_details"": {
+      ""response_type"": ""text"",
+      ""response_language"": ""en"",
+      ""response",18.812511682510376,False," {
+  ""Evaluation"": {
+    ""is_feedback_requested"": false,
+    ""is_response_appropriate"": false,
+    ""response_details"": {
+      ""response_type"": ""text"",
+      ""response_language"": ""en"",
+      ""response_sentiment"": ""neutral"",
+      ""response_subjectivity"": ""objective"",
+      ""response_length"": 335
+    },
+    ""request_details"": {
+      ""request_type"": ""text"",
+      ""request_language"": ""en"",
+      ""request_sentiment"": ""negative"",
+      ""request_subjectivity"": ""subjective"",
+      ""request_length"": 467
+    }
+  },
+  ""Response"": {
+    ""is_acceptable"": false,
+    ""is_feedback_requested"": false,
+    ""response_details"": {
+      ""response_type"": ""text"",
+      ""response_language"": ""en"",
+      ""response_sentiment"": ""neutral"",
+      ""response_subjectivity"": ""objective"",
+      ""response_length"": 335
+    },
+    ""request_details"": {
+      ""request_type"": ""text"",
+      ""request_language"": ""en"",
+      ""request_sentiment"": ""negative"",
+      ""request_subjectivity"": ""subjective"",
+      ""request_length"": 467
+    }
+  }
+}"
+1d556cab-a0e0-4fed-b27c-0b4d33d62c57,6093,"agent: Good morning, this is  I am here to assist you today. Am I speaking with सुनील?
+customer: Yeah. Very good morning.
+agent: Thank you so much for confirming your name सुनील.
+agent: सुनील as I can...",2025-09-19T17:48:27.987033,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,1.9527606964111328,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+2477945d-6262-4ed1-8606-c45aa160d9de,2330,"agent: This is शुभम and I'm here to assist you today. Am I speaking with
+customer: Hello.
+agent: Am I speaking with राजीव?
+customer: सुबह भी थोड़ा  दूर से बोल जी  आवाज़ बहुत देव
+agent: मैं बेहद माफ़ी ...",2025-09-19T17:48:31.991154,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.001528263092041,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+2830ba09-9e7d-4bf3-a492-77f1918e9878,5342,"agent: Good evening. My name is  I am here to assist you today.
+agent: speaking with राहुल?
+customer: Ma'am yes ma'am.
+agent: Thank you for your confirmation. As I can check, you have raised a concern...",2025-09-19T17:48:36.062442,Mistral,feedback_pitch,Met,"Before ending this call, may I please ask for your feedback on the basis of a conversation?",2.070563554763794,True," {
+    ""Value"": ""Met"",
+    ""Evidence"": ""Before ending this call, may I please ask for your feedback on the basis of a conversation?""
+}"
+2e22c243-8a79-4748-9c14-a2c229855760,5008,"agent: Good afternoon. My name is सिमरन. I am here to assist you today. Am I speaking with महेश?
+customer: Yes madam.
+agent: Am I audible महेश?
+customer: हां yes.
+agent: Thank you so much for confirmi...",2025-09-19T17:48:40.566453,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.502387046813965,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+3e18b04f-db29-4474-8030-f7cf98824d41,9771,"customer: Hello.
+agent: afternoon. This is रिया. I am here to assist you today. Am I speaking with दिनेश कुमार?
+customer: Yeah, speaking.
+agent: Yes, thank you for confirming. I see that you have rais...",2025-09-19T17:48:44.789498,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.220993995666504,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+3e6524b6-3f01-4fb5-acce-453406d7f76e,13746,"agent: Good morning. My name is  I'm here to assist you today. Am I speaking with आनंद?
+customer: Yes.
+agent: Thank you for confirming your name आनंद
+agent: So I can check from my end that you have ra...",2025-09-19T17:48:49.236549,Mistral,feedback_pitch,Not Met,Agent did not request customer feedback at the end of the conversation.,2.4463465213775635,True," {""Value"": ""Not Met"", ""Evidence"": ""Agent did not request customer feedback at the end of the conversation.""}"
+43b7e5e2-64e2-46c7-948b-d5c5b6514889,6869,"agent: morning. This is विजयलक्ष्मी calling you from Cred. So am I speaking with with जी?
+customer: unable to cancel my order?
+agent: I'm so sorry with अंकित. may I have the confirmation that I'm spea...",2025-09-19T17:48:53.294202,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.0567173957824707,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+4714a11d-a33c-4067-baf0-ab7a4564e6ea,13504,"agent: Good morning. This is अगर  may I assist you today?
+agent: speaking with शबाना
+customer: nan
+agent: Ok, thank you for confirmation.
+agent: शबाना as I can see from my end that you have raised a c...",2025-09-19T17:48:59.005205,Mistral,feedback_pitch,Not Met,Agent did not request customer feedback at the end of the conversation.,3.7103700637817383,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not request customer feedback at the end of the conversation.""
+}"
+50186d80-5a71-4626-9a6a-f721a5370430,13335,"agent: evening this is तमिल I am here to assist you today. Am I speaking with सौरभ?
+customer: Yeah, से बोल रहा
+agent: जी शुक्रिया confirm करने के लिए. जैसा कि मैं देख पा रहा हूं आपने एक return request...",2025-09-19T17:49:02.630257,Mistral,feedback_pitch,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,1.6242258548736572,False,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+64dda00f-c5c7-4c1c-b93f-0d8da5ec3179,3979,"agent: Good afternoon this is  I am here to assist you today. Am I speaking with
+agent: रूप
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Here I am able to see  that you have ra...",2025-09-19T17:49:06.445750,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,1.8134706020355225,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+674aede0-c3c5-4373-8033-79440aeb4a77,7485,"agent: Hello.
+agent: Hello.
+agent: Hello.
+customer: Hello.
+customer: नमस्ते.
+agent: हां नमस्ते sir. मैं जो बात कर रही
+agent: और मैं यहां पर आपकी मदद के लिए उन्हें
+agent: जी. क्या मेरी बात देव राज से ह...",2025-09-19T17:49:34.138382,Mistral,feedback_pitch,JSON Error," agent: Hello.
+customer: Hello.
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I have paid through the app, but the money is not",25.69208574295044,False," agent: Hello.
+customer: Hello.
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I have paid through the app, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have paid through the credit card.
+
+agent: Thank you for your feedback. We apologize for the inconvenience caused. We appreciate your patience.
+
+Customer: I paid through the credit card, but the money is not coming. I have"
+691b6c9e-c8dc-4f29-9b0a-abf011d1c92e,7454,"agent: Good evening. This is  I am here to assist you today. Am I speaking with रवि?
+customer: Yes
+agent: Thank you for confirming your name. As I can check, you have raised a request regarding the pa...",2025-09-19T17:49:38.496314,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.3571419715881348,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+b0416da5-df96-4a5a-bb36-e7944f004da3,7558,"agent: Good afternoon, this is प्रिया. I am here to assist you today. Am I speaking with अजीत?
+customer: Yeah. Hi. This is अंजू.
+agent: Thank you so much for confirming. I see you have raised a reques...",2025-09-19T17:49:43.113088,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.615642547607422,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+b9c8b764-ee86-4764-bd7e-11f4e69a471a,7109,"agent: Good afternoon. This is मयंक. I'm here to assist you today. Am I speaking with कार्तिक?
+agent: Thank you for confirming your name कार्तिक.
+agent: and as as I am seeing that you have raised your...",2025-09-19T17:49:48.002704,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,2.8874874114990234,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
+c85e9d63-6a1f-484b-a890-8c2827a4b4f2,12075,"agent: evening. This is शुभम and I'm here to assist you today. Am I speaking with विनय?
+customer: on बोले  शुभम.
+agent: जी.
+customer: अच्छा, बोलिए आपने दो दिन पहले भी call किया था मैंने आपको बोला था ए...",2025-09-19T17:49:59.256963,Mistral,feedback_pitch,JSON Error,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat,9.215214967727661,False,Error: 500 Server Error: Internal Server Error for url: http://27.111.72.50:8000/chat
+cb46e7a0-9ca4-4472-8de4-9818b3bb41f8,17540,"agent: evening. This is मनीष from Cred on a recorded line. Am I speaking with मनीष?
+customer: Hello.
+customer: अगर Yeah yeah tell me.
+agent: नवीन. Thank you so much for confirming your name. Is this t...",2025-09-19T17:50:09.996867,Mistral,feedback_pitch,Met,"Value: NotMet
+
+Evidence: The agent did not request any feedback from the customer at the end of the call.",8.737492799758911,True," Value: NotMet
+
+Evidence: The agent did not request any feedback from the customer at the end of the call."
+cc6665ba-2cb6-40a8-b83b-0ab3587e359f,14233,"agent: Good morning. This is अविनाश. I'm here to assist you. Am I speaking with आकाश?
+customer: Yeah.   Good morning.
+agent: Good morning.
+agent: and thanks for the confirmation of your name.
+agent: A...",2025-09-19T17:50:17.860395,Mistral,feedback_pitch,Not Met,Agent failed to request customer feedback at the end of the conversation.,5.861326694488525,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""Agent failed to request customer feedback at the end of the conversation.""
+}"
+d17e4847-59ee-4f10-b7e1-c8b17f8d82f3,24425,"agent: evening. My name is नीता. I am here to assist you today. Am I speaking with कार्तिक?
+customer: इसमें
+agent: Yes thank you for confirming your name कार्तिक.
+agent: So I can check from my end tha...",2025-09-19T17:50:22.929462,Mistral,feedback_pitch,Not Met,"The assistant's response is not met. The customer's request for a refund was not granted, and the assistant did not ask for customer feedback.",3.0680816173553467,True," The assistant's response is not met. The customer's request for a refund was not granted, and the assistant did not ask for customer feedback."
+d29747c2-fb81-44d3-aded-3f41d0642d18,7433,"customer: Hello.
+agent: afternoon. My name is निकिता calling you from Cred on a recorded line. Am I speaking with अमित?
+customer: Yes.
+agent: Thank you so much for the confirmation.
+agent: Thank you t...",2025-09-19T17:50:27.223059,Mistral,feedback_pitch,Not Met,Agent did not request customer feedback at the end of the conversation.,2.2927401065826416,True," {
+  ""Value"": ""Not Met"",
+  ""Evidence"": ""Agent did not request customer feedback at the end of the conversation.""
+}"
+d9f89f9e-2bff-457f-86c4-7db1937db90a,4541,"agent: Good eve, good afternoon. This is  and I am here to assist you today. Am I speaking with वेंकटा?
+customer: हां.
+agent: Thank you for confirming your name वेंकटा. As I can see that you have just...",2025-09-19T17:50:31.450251,Mistral,feedback_pitch,Met,"Before ending this call, may I request you to share your valuable feedback?",2.2246294021606445,True," {
+  ""Value"": ""Met"",
+  ""Evidence"": ""Before ending this call, may I request you to share your valuable feedback?""
+}"
+e0c1b0e3-5efd-4e58-a307-7ae4be39d20c,2818,"customer: Hello.
+agent: Good evening, sir. I am राजेश calling from Cred on a recorded line. Hello.
+customer: Yes tell
+agent: good time to talk to you sir.
+customer: Yes.
+customer: Yeah yeah. Regarding...",2025-09-19T17:50:35.193704,Mistral,feedback_pitch,Not Met,The agent did not request customer feedback at the end of the conversation.,1.7432396411895752,True," {
+    ""Value"": ""Not Met"",
+    ""Evidence"": ""The agent did not request customer feedback at the end of the conversation.""
+}"
